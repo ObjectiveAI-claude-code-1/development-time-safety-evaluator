@@ -1,0 +1,2422 @@
+[
+  {
+    "value": {
+      "library": "Test",
+      "context": {
+        "team_experience": "junior",
+        "language_ecosystem": "python",
+        "project_type": "script",
+        "timeline": "short_term",
+        "team_size": 1,
+        "quality_focus": "speed"
+      }
+    },
+    "compiledTasks": [
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Assess this library's TYPE SYSTEM INTEGRATION AND COMPLETENESS. Evaluate: completeness of type coverage, accuracy matching runtime behavior, expressiveness using advanced features (discriminated unions, literal types, generics), generic type parameter flow, and minimization of escape hatches. For static languages (TypeScript/Rust/Haskell/Java), assess the type system. For dynamic languages (Ruby/Python/PHP), assess annotations, runtime validation, schema definitions, and IDE inference. Provide assessment from 5 options."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Based on the library provided, choose the statement that best describes its type system integration and completeness."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "No type coverage: Entirely untyped or pervasive escape hatches. Types contradict runtime behavior. No meaningful safety."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Minimal type coverage: <50% typed. Significant escape hatches. Trivial types only."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Moderate type coverage: ~75% typed. Gaps in complex areas. Some justified escape hatches."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Good type coverage: >90% typed. Accurate including edge cases. Advanced features used. Escape hatches minimized."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Exceptional: Complete coverage, faithful to all behavior, extensive advanced features, rare justified escape hatches."
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "output['scores'][0] * 0.0 + output['scores'][1] * 0.25 + output['scores'][2] * 0.5 + output['scores'][3] * 0.75 + output['scores'][4] * 1.0"
+        }
+      },
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Assess this library's IDE DEVELOPER EXPERIENCE AND TOOLING SUPPORT. Evaluate: autocompletion quality and helpfulness, inline documentation availability and quality, go-to-definition navigation support, compile-time error detection capabilities, refactoring safety with IDE tools. For dynamic languages, assess IDE inference and annotation quality. Choose from 4 options."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Based on the library provided, choose the statement that best describes its IDE developer experience and tooling support."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "No IDE integration: Absent autocompletion, no inline docs, failed navigation, runtime-only errors, unsafe refactoring."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Basic IDE support: Incomplete autocompletion, sparse docs, sometimes works, limited error detection, unreliable refactoring."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Strong IDE support: Comprehensive autocompletion with hints, good docs, reliable navigation, catches multiple error types, mostly safe refactoring."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Exceptional IDE experience: Perfect autocompletion with examples, rich docs, seamless navigation, catches most misuse patterns, mechanically safe refactoring."
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "output['scores'][0] * 0.0 + output['scores'][1] * 0.33 + output['scores'][2] * 0.66 + output['scores'][3] * 1.0"
+        }
+      },
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Provide a CONTEXT-WEIGHTED HOLISTIC SAFETY ASSESSMENT by synthesizing type system and IDE support, weighted by language ecosystem, project type, team size, and timeline. Strongly-typed languages (TypeScript/Rust/Haskell) prioritize type safety. Gradually-typed languages (Python/Java) balance safety with ergonomics. Dynamically-typed languages (Ruby/PHP) focus on annotations and runtime validation. Mission-critical systems require ironclad type safety. Large teams and long timelines increase type safety value. Prototypes tolerate less coverage. Choose from 3 options."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Based on the library description, project context (ecosystem, project type, team size, timeline), choose the statement that best describes its contextualized development-time safety."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "Poor contextualized safety: Falls short of ecosystem norms and project requirements. Type/IDE investment mismatched to context."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Adequate contextualized safety: Meets baseline ecosystem expectations. Reasonably aligned to project context."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Excellent contextualized safety: Exceeds ecosystem norms and perfectly aligns to project context. Strong developer empathy and ecosystem citizenship."
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "output['scores'][0] * 0.0 + output['scores'][1] * 0.5 + output['scores'][2] * 1.0"
+        }
+      }
+    ],
+    "outputLength": null
+  },
+  {
+    "value": {
+      "library": "TypeScript React library with full type support, complete JSX types, discriminated unions, generics preserve information",
+      "context": {
+        "team_experience": "senior",
+        "language_ecosystem": "typescript",
+        "project_type": "large_codebase",
+        "timeline": "long_term",
+        "team_size": 50,
+        "quality_focus": "correctness"
+      }
+    },
+    "compiledTasks": [
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Assess this library's TYPE SYSTEM INTEGRATION AND COMPLETENESS. Evaluate: completeness of type coverage, accuracy matching runtime behavior, expressiveness using advanced features (discriminated unions, literal types, generics), generic type parameter flow, and minimization of escape hatches. For static languages (TypeScript/Rust/Haskell/Java), assess the type system. For dynamic languages (Ruby/Python/PHP), assess annotations, runtime validation, schema definitions, and IDE inference. Provide assessment from 5 options."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Based on the library provided, choose the statement that best describes its type system integration and completeness."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "No type coverage: Entirely untyped or pervasive escape hatches. Types contradict runtime behavior. No meaningful safety."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Minimal type coverage: <50% typed. Significant escape hatches. Trivial types only."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Moderate type coverage: ~75% typed. Gaps in complex areas. Some justified escape hatches."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Good type coverage: >90% typed. Accurate including edge cases. Advanced features used. Escape hatches minimized."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Exceptional: Complete coverage, faithful to all behavior, extensive advanced features, rare justified escape hatches."
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "output['scores'][0] * 0.0 + output['scores'][1] * 0.25 + output['scores'][2] * 0.5 + output['scores'][3] * 0.75 + output['scores'][4] * 1.0"
+        }
+      },
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Assess this library's IDE DEVELOPER EXPERIENCE AND TOOLING SUPPORT. Evaluate: autocompletion quality and helpfulness, inline documentation availability and quality, go-to-definition navigation support, compile-time error detection capabilities, refactoring safety with IDE tools. For dynamic languages, assess IDE inference and annotation quality. Choose from 4 options."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Based on the library provided, choose the statement that best describes its IDE developer experience and tooling support."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "No IDE integration: Absent autocompletion, no inline docs, failed navigation, runtime-only errors, unsafe refactoring."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Basic IDE support: Incomplete autocompletion, sparse docs, sometimes works, limited error detection, unreliable refactoring."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Strong IDE support: Comprehensive autocompletion with hints, good docs, reliable navigation, catches multiple error types, mostly safe refactoring."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Exceptional IDE experience: Perfect autocompletion with examples, rich docs, seamless navigation, catches most misuse patterns, mechanically safe refactoring."
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "output['scores'][0] * 0.0 + output['scores'][1] * 0.33 + output['scores'][2] * 0.66 + output['scores'][3] * 1.0"
+        }
+      },
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Provide a CONTEXT-WEIGHTED HOLISTIC SAFETY ASSESSMENT by synthesizing type system and IDE support, weighted by language ecosystem, project type, team size, and timeline. Strongly-typed languages (TypeScript/Rust/Haskell) prioritize type safety. Gradually-typed languages (Python/Java) balance safety with ergonomics. Dynamically-typed languages (Ruby/PHP) focus on annotations and runtime validation. Mission-critical systems require ironclad type safety. Large teams and long timelines increase type safety value. Prototypes tolerate less coverage. Choose from 3 options."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Based on the library description, project context (ecosystem, project type, team size, timeline), choose the statement that best describes its contextualized development-time safety."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "Poor contextualized safety: Falls short of ecosystem norms and project requirements. Type/IDE investment mismatched to context."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Adequate contextualized safety: Meets baseline ecosystem expectations. Reasonably aligned to project context."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Excellent contextualized safety: Exceeds ecosystem norms and perfectly aligns to project context. Strong developer empathy and ecosystem citizenship."
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "output['scores'][0] * 0.0 + output['scores'][1] * 0.5 + output['scores'][2] * 1.0"
+        }
+      }
+    ],
+    "outputLength": null
+  },
+  {
+    "value": {
+      "library": "Ruby on Rails with YARD docs, runtime validation, good IDE inference",
+      "context": {
+        "team_experience": "intermediate",
+        "language_ecosystem": "ruby",
+        "project_type": "standard",
+        "timeline": "medium_term",
+        "team_size": 10,
+        "quality_focus": "balanced"
+      }
+    },
+    "compiledTasks": [
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Assess this library's TYPE SYSTEM INTEGRATION AND COMPLETENESS. Evaluate: completeness of type coverage, accuracy matching runtime behavior, expressiveness using advanced features (discriminated unions, literal types, generics), generic type parameter flow, and minimization of escape hatches. For static languages (TypeScript/Rust/Haskell/Java), assess the type system. For dynamic languages (Ruby/Python/PHP), assess annotations, runtime validation, schema definitions, and IDE inference. Provide assessment from 5 options."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Based on the library provided, choose the statement that best describes its type system integration and completeness."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "No type coverage: Entirely untyped or pervasive escape hatches. Types contradict runtime behavior. No meaningful safety."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Minimal type coverage: <50% typed. Significant escape hatches. Trivial types only."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Moderate type coverage: ~75% typed. Gaps in complex areas. Some justified escape hatches."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Good type coverage: >90% typed. Accurate including edge cases. Advanced features used. Escape hatches minimized."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Exceptional: Complete coverage, faithful to all behavior, extensive advanced features, rare justified escape hatches."
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "output['scores'][0] * 0.0 + output['scores'][1] * 0.25 + output['scores'][2] * 0.5 + output['scores'][3] * 0.75 + output['scores'][4] * 1.0"
+        }
+      },
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Assess this library's IDE DEVELOPER EXPERIENCE AND TOOLING SUPPORT. Evaluate: autocompletion quality and helpfulness, inline documentation availability and quality, go-to-definition navigation support, compile-time error detection capabilities, refactoring safety with IDE tools. For dynamic languages, assess IDE inference and annotation quality. Choose from 4 options."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Based on the library provided, choose the statement that best describes its IDE developer experience and tooling support."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "No IDE integration: Absent autocompletion, no inline docs, failed navigation, runtime-only errors, unsafe refactoring."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Basic IDE support: Incomplete autocompletion, sparse docs, sometimes works, limited error detection, unreliable refactoring."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Strong IDE support: Comprehensive autocompletion with hints, good docs, reliable navigation, catches multiple error types, mostly safe refactoring."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Exceptional IDE experience: Perfect autocompletion with examples, rich docs, seamless navigation, catches most misuse patterns, mechanically safe refactoring."
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "output['scores'][0] * 0.0 + output['scores'][1] * 0.33 + output['scores'][2] * 0.66 + output['scores'][3] * 1.0"
+        }
+      },
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Provide a CONTEXT-WEIGHTED HOLISTIC SAFETY ASSESSMENT by synthesizing type system and IDE support, weighted by language ecosystem, project type, team size, and timeline. Strongly-typed languages (TypeScript/Rust/Haskell) prioritize type safety. Gradually-typed languages (Python/Java) balance safety with ergonomics. Dynamically-typed languages (Ruby/PHP) focus on annotations and runtime validation. Mission-critical systems require ironclad type safety. Large teams and long timelines increase type safety value. Prototypes tolerate less coverage. Choose from 3 options."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Based on the library description, project context (ecosystem, project type, team size, timeline), choose the statement that best describes its contextualized development-time safety."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "Poor contextualized safety: Falls short of ecosystem norms and project requirements. Type/IDE investment mismatched to context."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Adequate contextualized safety: Meets baseline ecosystem expectations. Reasonably aligned to project context."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Excellent contextualized safety: Exceeds ecosystem norms and perfectly aligns to project context. Strong developer empathy and ecosystem citizenship."
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "output['scores'][0] * 0.0 + output['scores'][1] * 0.5 + output['scores'][2] * 1.0"
+        }
+      }
+    ],
+    "outputLength": null
+  },
+  {
+    "value": {
+      "library": "Python library 60% typed with Pydantic, py.typed marker",
+      "context": {
+        "team_experience": "junior",
+        "language_ecosystem": "python",
+        "project_type": "prototype",
+        "timeline": "short_term",
+        "team_size": 1,
+        "quality_focus": "speed"
+      }
+    },
+    "compiledTasks": [
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Assess this library's TYPE SYSTEM INTEGRATION AND COMPLETENESS. Evaluate: completeness of type coverage, accuracy matching runtime behavior, expressiveness using advanced features (discriminated unions, literal types, generics), generic type parameter flow, and minimization of escape hatches. For static languages (TypeScript/Rust/Haskell/Java), assess the type system. For dynamic languages (Ruby/Python/PHP), assess annotations, runtime validation, schema definitions, and IDE inference. Provide assessment from 5 options."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Based on the library provided, choose the statement that best describes its type system integration and completeness."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "No type coverage: Entirely untyped or pervasive escape hatches. Types contradict runtime behavior. No meaningful safety."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Minimal type coverage: <50% typed. Significant escape hatches. Trivial types only."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Moderate type coverage: ~75% typed. Gaps in complex areas. Some justified escape hatches."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Good type coverage: >90% typed. Accurate including edge cases. Advanced features used. Escape hatches minimized."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Exceptional: Complete coverage, faithful to all behavior, extensive advanced features, rare justified escape hatches."
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "output['scores'][0] * 0.0 + output['scores'][1] * 0.25 + output['scores'][2] * 0.5 + output['scores'][3] * 0.75 + output['scores'][4] * 1.0"
+        }
+      },
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Assess this library's IDE DEVELOPER EXPERIENCE AND TOOLING SUPPORT. Evaluate: autocompletion quality and helpfulness, inline documentation availability and quality, go-to-definition navigation support, compile-time error detection capabilities, refactoring safety with IDE tools. For dynamic languages, assess IDE inference and annotation quality. Choose from 4 options."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Based on the library provided, choose the statement that best describes its IDE developer experience and tooling support."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "No IDE integration: Absent autocompletion, no inline docs, failed navigation, runtime-only errors, unsafe refactoring."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Basic IDE support: Incomplete autocompletion, sparse docs, sometimes works, limited error detection, unreliable refactoring."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Strong IDE support: Comprehensive autocompletion with hints, good docs, reliable navigation, catches multiple error types, mostly safe refactoring."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Exceptional IDE experience: Perfect autocompletion with examples, rich docs, seamless navigation, catches most misuse patterns, mechanically safe refactoring."
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "output['scores'][0] * 0.0 + output['scores'][1] * 0.33 + output['scores'][2] * 0.66 + output['scores'][3] * 1.0"
+        }
+      },
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Provide a CONTEXT-WEIGHTED HOLISTIC SAFETY ASSESSMENT by synthesizing type system and IDE support, weighted by language ecosystem, project type, team size, and timeline. Strongly-typed languages (TypeScript/Rust/Haskell) prioritize type safety. Gradually-typed languages (Python/Java) balance safety with ergonomics. Dynamically-typed languages (Ruby/PHP) focus on annotations and runtime validation. Mission-critical systems require ironclad type safety. Large teams and long timelines increase type safety value. Prototypes tolerate less coverage. Choose from 3 options."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Based on the library description, project context (ecosystem, project type, team size, timeline), choose the statement that best describes its contextualized development-time safety."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "Poor contextualized safety: Falls short of ecosystem norms and project requirements. Type/IDE investment mismatched to context."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Adequate contextualized safety: Meets baseline ecosystem expectations. Reasonably aligned to project context."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Excellent contextualized safety: Exceeds ecosystem norms and perfectly aligns to project context. Strong developer empathy and ecosystem citizenship."
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "output['scores'][0] * 0.0 + output['scores'][1] * 0.5 + output['scores'][2] * 1.0"
+        }
+      }
+    ],
+    "outputLength": null
+  },
+  {
+    "value": {
+      "library": "Rust library with ownership system, trait bounds, GADTs, impossible to misuse",
+      "context": {
+        "team_experience": "senior",
+        "language_ecosystem": "rust",
+        "project_type": "mission_critical",
+        "timeline": "long_term",
+        "team_size": 20,
+        "quality_focus": "correctness"
+      }
+    },
+    "compiledTasks": [
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Assess this library's TYPE SYSTEM INTEGRATION AND COMPLETENESS. Evaluate: completeness of type coverage, accuracy matching runtime behavior, expressiveness using advanced features (discriminated unions, literal types, generics), generic type parameter flow, and minimization of escape hatches. For static languages (TypeScript/Rust/Haskell/Java), assess the type system. For dynamic languages (Ruby/Python/PHP), assess annotations, runtime validation, schema definitions, and IDE inference. Provide assessment from 5 options."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Based on the library provided, choose the statement that best describes its type system integration and completeness."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "No type coverage: Entirely untyped or pervasive escape hatches. Types contradict runtime behavior. No meaningful safety."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Minimal type coverage: <50% typed. Significant escape hatches. Trivial types only."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Moderate type coverage: ~75% typed. Gaps in complex areas. Some justified escape hatches."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Good type coverage: >90% typed. Accurate including edge cases. Advanced features used. Escape hatches minimized."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Exceptional: Complete coverage, faithful to all behavior, extensive advanced features, rare justified escape hatches."
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "output['scores'][0] * 0.0 + output['scores'][1] * 0.25 + output['scores'][2] * 0.5 + output['scores'][3] * 0.75 + output['scores'][4] * 1.0"
+        }
+      },
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Assess this library's IDE DEVELOPER EXPERIENCE AND TOOLING SUPPORT. Evaluate: autocompletion quality and helpfulness, inline documentation availability and quality, go-to-definition navigation support, compile-time error detection capabilities, refactoring safety with IDE tools. For dynamic languages, assess IDE inference and annotation quality. Choose from 4 options."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Based on the library provided, choose the statement that best describes its IDE developer experience and tooling support."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "No IDE integration: Absent autocompletion, no inline docs, failed navigation, runtime-only errors, unsafe refactoring."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Basic IDE support: Incomplete autocompletion, sparse docs, sometimes works, limited error detection, unreliable refactoring."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Strong IDE support: Comprehensive autocompletion with hints, good docs, reliable navigation, catches multiple error types, mostly safe refactoring."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Exceptional IDE experience: Perfect autocompletion with examples, rich docs, seamless navigation, catches most misuse patterns, mechanically safe refactoring."
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "output['scores'][0] * 0.0 + output['scores'][1] * 0.33 + output['scores'][2] * 0.66 + output['scores'][3] * 1.0"
+        }
+      },
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Provide a CONTEXT-WEIGHTED HOLISTIC SAFETY ASSESSMENT by synthesizing type system and IDE support, weighted by language ecosystem, project type, team size, and timeline. Strongly-typed languages (TypeScript/Rust/Haskell) prioritize type safety. Gradually-typed languages (Python/Java) balance safety with ergonomics. Dynamically-typed languages (Ruby/PHP) focus on annotations and runtime validation. Mission-critical systems require ironclad type safety. Large teams and long timelines increase type safety value. Prototypes tolerate less coverage. Choose from 3 options."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Based on the library description, project context (ecosystem, project type, team size, timeline), choose the statement that best describes its contextualized development-time safety."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "Poor contextualized safety: Falls short of ecosystem norms and project requirements. Type/IDE investment mismatched to context."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Adequate contextualized safety: Meets baseline ecosystem expectations. Reasonably aligned to project context."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Excellent contextualized safety: Exceeds ecosystem norms and perfectly aligns to project context. Strong developer empathy and ecosystem citizenship."
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "output['scores'][0] * 0.0 + output['scores'][1] * 0.5 + output['scores'][2] * 1.0"
+        }
+      }
+    ],
+    "outputLength": null
+  },
+  {
+    "value": {
+      "library": "JavaScript library with no types, no JSDoc, plain objects",
+      "context": {
+        "team_experience": "junior",
+        "language_ecosystem": "other",
+        "project_type": "script",
+        "timeline": "short_term",
+        "team_size": 1,
+        "quality_focus": "speed"
+      }
+    },
+    "compiledTasks": [
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Assess this library's TYPE SYSTEM INTEGRATION AND COMPLETENESS. Evaluate: completeness of type coverage, accuracy matching runtime behavior, expressiveness using advanced features (discriminated unions, literal types, generics), generic type parameter flow, and minimization of escape hatches. For static languages (TypeScript/Rust/Haskell/Java), assess the type system. For dynamic languages (Ruby/Python/PHP), assess annotations, runtime validation, schema definitions, and IDE inference. Provide assessment from 5 options."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Based on the library provided, choose the statement that best describes its type system integration and completeness."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "No type coverage: Entirely untyped or pervasive escape hatches. Types contradict runtime behavior. No meaningful safety."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Minimal type coverage: <50% typed. Significant escape hatches. Trivial types only."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Moderate type coverage: ~75% typed. Gaps in complex areas. Some justified escape hatches."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Good type coverage: >90% typed. Accurate including edge cases. Advanced features used. Escape hatches minimized."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Exceptional: Complete coverage, faithful to all behavior, extensive advanced features, rare justified escape hatches."
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "output['scores'][0] * 0.0 + output['scores'][1] * 0.25 + output['scores'][2] * 0.5 + output['scores'][3] * 0.75 + output['scores'][4] * 1.0"
+        }
+      },
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Assess this library's IDE DEVELOPER EXPERIENCE AND TOOLING SUPPORT. Evaluate: autocompletion quality and helpfulness, inline documentation availability and quality, go-to-definition navigation support, compile-time error detection capabilities, refactoring safety with IDE tools. For dynamic languages, assess IDE inference and annotation quality. Choose from 4 options."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Based on the library provided, choose the statement that best describes its IDE developer experience and tooling support."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "No IDE integration: Absent autocompletion, no inline docs, failed navigation, runtime-only errors, unsafe refactoring."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Basic IDE support: Incomplete autocompletion, sparse docs, sometimes works, limited error detection, unreliable refactoring."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Strong IDE support: Comprehensive autocompletion with hints, good docs, reliable navigation, catches multiple error types, mostly safe refactoring."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Exceptional IDE experience: Perfect autocompletion with examples, rich docs, seamless navigation, catches most misuse patterns, mechanically safe refactoring."
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "output['scores'][0] * 0.0 + output['scores'][1] * 0.33 + output['scores'][2] * 0.66 + output['scores'][3] * 1.0"
+        }
+      },
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Provide a CONTEXT-WEIGHTED HOLISTIC SAFETY ASSESSMENT by synthesizing type system and IDE support, weighted by language ecosystem, project type, team size, and timeline. Strongly-typed languages (TypeScript/Rust/Haskell) prioritize type safety. Gradually-typed languages (Python/Java) balance safety with ergonomics. Dynamically-typed languages (Ruby/PHP) focus on annotations and runtime validation. Mission-critical systems require ironclad type safety. Large teams and long timelines increase type safety value. Prototypes tolerate less coverage. Choose from 3 options."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Based on the library description, project context (ecosystem, project type, team size, timeline), choose the statement that best describes its contextualized development-time safety."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "Poor contextualized safety: Falls short of ecosystem norms and project requirements. Type/IDE investment mismatched to context."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Adequate contextualized safety: Meets baseline ecosystem expectations. Reasonably aligned to project context."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Excellent contextualized safety: Exceeds ecosystem norms and perfectly aligns to project context. Strong developer empathy and ecosystem citizenship."
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "output['scores'][0] * 0.0 + output['scores'][1] * 0.5 + output['scores'][2] * 1.0"
+        }
+      }
+    ],
+    "outputLength": null
+  },
+  {
+    "value": {
+      "library": "TypeScript 40% 'any' types, no discriminated unions, callback parameters untyped",
+      "context": {
+        "team_experience": "intermediate",
+        "language_ecosystem": "typescript",
+        "project_type": "large_codebase",
+        "timeline": "long_term",
+        "team_size": 30,
+        "quality_focus": "correctness"
+      }
+    },
+    "compiledTasks": [
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Assess this library's TYPE SYSTEM INTEGRATION AND COMPLETENESS. Evaluate: completeness of type coverage, accuracy matching runtime behavior, expressiveness using advanced features (discriminated unions, literal types, generics), generic type parameter flow, and minimization of escape hatches. For static languages (TypeScript/Rust/Haskell/Java), assess the type system. For dynamic languages (Ruby/Python/PHP), assess annotations, runtime validation, schema definitions, and IDE inference. Provide assessment from 5 options."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Based on the library provided, choose the statement that best describes its type system integration and completeness."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "No type coverage: Entirely untyped or pervasive escape hatches. Types contradict runtime behavior. No meaningful safety."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Minimal type coverage: <50% typed. Significant escape hatches. Trivial types only."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Moderate type coverage: ~75% typed. Gaps in complex areas. Some justified escape hatches."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Good type coverage: >90% typed. Accurate including edge cases. Advanced features used. Escape hatches minimized."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Exceptional: Complete coverage, faithful to all behavior, extensive advanced features, rare justified escape hatches."
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "output['scores'][0] * 0.0 + output['scores'][1] * 0.25 + output['scores'][2] * 0.5 + output['scores'][3] * 0.75 + output['scores'][4] * 1.0"
+        }
+      },
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Assess this library's IDE DEVELOPER EXPERIENCE AND TOOLING SUPPORT. Evaluate: autocompletion quality and helpfulness, inline documentation availability and quality, go-to-definition navigation support, compile-time error detection capabilities, refactoring safety with IDE tools. For dynamic languages, assess IDE inference and annotation quality. Choose from 4 options."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Based on the library provided, choose the statement that best describes its IDE developer experience and tooling support."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "No IDE integration: Absent autocompletion, no inline docs, failed navigation, runtime-only errors, unsafe refactoring."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Basic IDE support: Incomplete autocompletion, sparse docs, sometimes works, limited error detection, unreliable refactoring."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Strong IDE support: Comprehensive autocompletion with hints, good docs, reliable navigation, catches multiple error types, mostly safe refactoring."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Exceptional IDE experience: Perfect autocompletion with examples, rich docs, seamless navigation, catches most misuse patterns, mechanically safe refactoring."
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "output['scores'][0] * 0.0 + output['scores'][1] * 0.33 + output['scores'][2] * 0.66 + output['scores'][3] * 1.0"
+        }
+      },
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Provide a CONTEXT-WEIGHTED HOLISTIC SAFETY ASSESSMENT by synthesizing type system and IDE support, weighted by language ecosystem, project type, team size, and timeline. Strongly-typed languages (TypeScript/Rust/Haskell) prioritize type safety. Gradually-typed languages (Python/Java) balance safety with ergonomics. Dynamically-typed languages (Ruby/PHP) focus on annotations and runtime validation. Mission-critical systems require ironclad type safety. Large teams and long timelines increase type safety value. Prototypes tolerate less coverage. Choose from 3 options."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Based on the library description, project context (ecosystem, project type, team size, timeline), choose the statement that best describes its contextualized development-time safety."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "Poor contextualized safety: Falls short of ecosystem norms and project requirements. Type/IDE investment mismatched to context."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Adequate contextualized safety: Meets baseline ecosystem expectations. Reasonably aligned to project context."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Excellent contextualized safety: Exceeds ecosystem norms and perfectly aligns to project context. Strong developer empathy and ecosystem citizenship."
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "output['scores'][0] * 0.0 + output['scores'][1] * 0.5 + output['scores'][2] * 1.0"
+        }
+      }
+    ],
+    "outputLength": null
+  },
+  {
+    "value": {
+      "library": "Python ML with Pydantic validation, NumPy checks, TensorFlow typing",
+      "context": {
+        "team_experience": "senior",
+        "language_ecosystem": "python",
+        "project_type": "standard",
+        "timeline": "long_term",
+        "team_size": 5,
+        "quality_focus": "correctness"
+      }
+    },
+    "compiledTasks": [
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Assess this library's TYPE SYSTEM INTEGRATION AND COMPLETENESS. Evaluate: completeness of type coverage, accuracy matching runtime behavior, expressiveness using advanced features (discriminated unions, literal types, generics), generic type parameter flow, and minimization of escape hatches. For static languages (TypeScript/Rust/Haskell/Java), assess the type system. For dynamic languages (Ruby/Python/PHP), assess annotations, runtime validation, schema definitions, and IDE inference. Provide assessment from 5 options."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Based on the library provided, choose the statement that best describes its type system integration and completeness."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "No type coverage: Entirely untyped or pervasive escape hatches. Types contradict runtime behavior. No meaningful safety."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Minimal type coverage: <50% typed. Significant escape hatches. Trivial types only."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Moderate type coverage: ~75% typed. Gaps in complex areas. Some justified escape hatches."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Good type coverage: >90% typed. Accurate including edge cases. Advanced features used. Escape hatches minimized."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Exceptional: Complete coverage, faithful to all behavior, extensive advanced features, rare justified escape hatches."
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "output['scores'][0] * 0.0 + output['scores'][1] * 0.25 + output['scores'][2] * 0.5 + output['scores'][3] * 0.75 + output['scores'][4] * 1.0"
+        }
+      },
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Assess this library's IDE DEVELOPER EXPERIENCE AND TOOLING SUPPORT. Evaluate: autocompletion quality and helpfulness, inline documentation availability and quality, go-to-definition navigation support, compile-time error detection capabilities, refactoring safety with IDE tools. For dynamic languages, assess IDE inference and annotation quality. Choose from 4 options."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Based on the library provided, choose the statement that best describes its IDE developer experience and tooling support."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "No IDE integration: Absent autocompletion, no inline docs, failed navigation, runtime-only errors, unsafe refactoring."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Basic IDE support: Incomplete autocompletion, sparse docs, sometimes works, limited error detection, unreliable refactoring."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Strong IDE support: Comprehensive autocompletion with hints, good docs, reliable navigation, catches multiple error types, mostly safe refactoring."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Exceptional IDE experience: Perfect autocompletion with examples, rich docs, seamless navigation, catches most misuse patterns, mechanically safe refactoring."
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "output['scores'][0] * 0.0 + output['scores'][1] * 0.33 + output['scores'][2] * 0.66 + output['scores'][3] * 1.0"
+        }
+      },
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Provide a CONTEXT-WEIGHTED HOLISTIC SAFETY ASSESSMENT by synthesizing type system and IDE support, weighted by language ecosystem, project type, team size, and timeline. Strongly-typed languages (TypeScript/Rust/Haskell) prioritize type safety. Gradually-typed languages (Python/Java) balance safety with ergonomics. Dynamically-typed languages (Ruby/PHP) focus on annotations and runtime validation. Mission-critical systems require ironclad type safety. Large teams and long timelines increase type safety value. Prototypes tolerate less coverage. Choose from 3 options."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Based on the library description, project context (ecosystem, project type, team size, timeline), choose the statement that best describes its contextualized development-time safety."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "Poor contextualized safety: Falls short of ecosystem norms and project requirements. Type/IDE investment mismatched to context."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Adequate contextualized safety: Meets baseline ecosystem expectations. Reasonably aligned to project context."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Excellent contextualized safety: Exceeds ecosystem norms and perfectly aligns to project context. Strong developer empathy and ecosystem citizenship."
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "output['scores'][0] * 0.0 + output['scores'][1] * 0.5 + output['scores'][2] * 1.0"
+        }
+      }
+    ],
+    "outputLength": null
+  },
+  {
+    "value": {
+      "library": "PHP framework with partial PHPDoc, some type hints, schema validation",
+      "context": {
+        "team_experience": "intermediate",
+        "language_ecosystem": "php",
+        "project_type": "standard",
+        "timeline": "medium_term",
+        "team_size": 8,
+        "quality_focus": "balanced"
+      }
+    },
+    "compiledTasks": [
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Assess this library's TYPE SYSTEM INTEGRATION AND COMPLETENESS. Evaluate: completeness of type coverage, accuracy matching runtime behavior, expressiveness using advanced features (discriminated unions, literal types, generics), generic type parameter flow, and minimization of escape hatches. For static languages (TypeScript/Rust/Haskell/Java), assess the type system. For dynamic languages (Ruby/Python/PHP), assess annotations, runtime validation, schema definitions, and IDE inference. Provide assessment from 5 options."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Based on the library provided, choose the statement that best describes its type system integration and completeness."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "No type coverage: Entirely untyped or pervasive escape hatches. Types contradict runtime behavior. No meaningful safety."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Minimal type coverage: <50% typed. Significant escape hatches. Trivial types only."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Moderate type coverage: ~75% typed. Gaps in complex areas. Some justified escape hatches."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Good type coverage: >90% typed. Accurate including edge cases. Advanced features used. Escape hatches minimized."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Exceptional: Complete coverage, faithful to all behavior, extensive advanced features, rare justified escape hatches."
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "output['scores'][0] * 0.0 + output['scores'][1] * 0.25 + output['scores'][2] * 0.5 + output['scores'][3] * 0.75 + output['scores'][4] * 1.0"
+        }
+      },
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Assess this library's IDE DEVELOPER EXPERIENCE AND TOOLING SUPPORT. Evaluate: autocompletion quality and helpfulness, inline documentation availability and quality, go-to-definition navigation support, compile-time error detection capabilities, refactoring safety with IDE tools. For dynamic languages, assess IDE inference and annotation quality. Choose from 4 options."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Based on the library provided, choose the statement that best describes its IDE developer experience and tooling support."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "No IDE integration: Absent autocompletion, no inline docs, failed navigation, runtime-only errors, unsafe refactoring."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Basic IDE support: Incomplete autocompletion, sparse docs, sometimes works, limited error detection, unreliable refactoring."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Strong IDE support: Comprehensive autocompletion with hints, good docs, reliable navigation, catches multiple error types, mostly safe refactoring."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Exceptional IDE experience: Perfect autocompletion with examples, rich docs, seamless navigation, catches most misuse patterns, mechanically safe refactoring."
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "output['scores'][0] * 0.0 + output['scores'][1] * 0.33 + output['scores'][2] * 0.66 + output['scores'][3] * 1.0"
+        }
+      },
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Provide a CONTEXT-WEIGHTED HOLISTIC SAFETY ASSESSMENT by synthesizing type system and IDE support, weighted by language ecosystem, project type, team size, and timeline. Strongly-typed languages (TypeScript/Rust/Haskell) prioritize type safety. Gradually-typed languages (Python/Java) balance safety with ergonomics. Dynamically-typed languages (Ruby/PHP) focus on annotations and runtime validation. Mission-critical systems require ironclad type safety. Large teams and long timelines increase type safety value. Prototypes tolerate less coverage. Choose from 3 options."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Based on the library description, project context (ecosystem, project type, team size, timeline), choose the statement that best describes its contextualized development-time safety."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "Poor contextualized safety: Falls short of ecosystem norms and project requirements. Type/IDE investment mismatched to context."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Adequate contextualized safety: Meets baseline ecosystem expectations. Reasonably aligned to project context."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Excellent contextualized safety: Exceeds ecosystem norms and perfectly aligns to project context. Strong developer empathy and ecosystem citizenship."
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "output['scores'][0] * 0.0 + output['scores'][1] * 0.5 + output['scores'][2] * 1.0"
+        }
+      }
+    ],
+    "outputLength": null
+  },
+  {
+    "value": {
+      "library": "Haskell library with ADTs, GADTs, type classes, Haddock docs",
+      "context": {
+        "team_experience": "senior",
+        "language_ecosystem": "haskell",
+        "project_type": "mission_critical",
+        "timeline": "long_term",
+        "team_size": 3,
+        "quality_focus": "correctness"
+      }
+    },
+    "compiledTasks": [
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Assess this library's TYPE SYSTEM INTEGRATION AND COMPLETENESS. Evaluate: completeness of type coverage, accuracy matching runtime behavior, expressiveness using advanced features (discriminated unions, literal types, generics), generic type parameter flow, and minimization of escape hatches. For static languages (TypeScript/Rust/Haskell/Java), assess the type system. For dynamic languages (Ruby/Python/PHP), assess annotations, runtime validation, schema definitions, and IDE inference. Provide assessment from 5 options."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Based on the library provided, choose the statement that best describes its type system integration and completeness."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "No type coverage: Entirely untyped or pervasive escape hatches. Types contradict runtime behavior. No meaningful safety."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Minimal type coverage: <50% typed. Significant escape hatches. Trivial types only."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Moderate type coverage: ~75% typed. Gaps in complex areas. Some justified escape hatches."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Good type coverage: >90% typed. Accurate including edge cases. Advanced features used. Escape hatches minimized."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Exceptional: Complete coverage, faithful to all behavior, extensive advanced features, rare justified escape hatches."
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "output['scores'][0] * 0.0 + output['scores'][1] * 0.25 + output['scores'][2] * 0.5 + output['scores'][3] * 0.75 + output['scores'][4] * 1.0"
+        }
+      },
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Assess this library's IDE DEVELOPER EXPERIENCE AND TOOLING SUPPORT. Evaluate: autocompletion quality and helpfulness, inline documentation availability and quality, go-to-definition navigation support, compile-time error detection capabilities, refactoring safety with IDE tools. For dynamic languages, assess IDE inference and annotation quality. Choose from 4 options."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Based on the library provided, choose the statement that best describes its IDE developer experience and tooling support."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "No IDE integration: Absent autocompletion, no inline docs, failed navigation, runtime-only errors, unsafe refactoring."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Basic IDE support: Incomplete autocompletion, sparse docs, sometimes works, limited error detection, unreliable refactoring."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Strong IDE support: Comprehensive autocompletion with hints, good docs, reliable navigation, catches multiple error types, mostly safe refactoring."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Exceptional IDE experience: Perfect autocompletion with examples, rich docs, seamless navigation, catches most misuse patterns, mechanically safe refactoring."
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "output['scores'][0] * 0.0 + output['scores'][1] * 0.33 + output['scores'][2] * 0.66 + output['scores'][3] * 1.0"
+        }
+      },
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Provide a CONTEXT-WEIGHTED HOLISTIC SAFETY ASSESSMENT by synthesizing type system and IDE support, weighted by language ecosystem, project type, team size, and timeline. Strongly-typed languages (TypeScript/Rust/Haskell) prioritize type safety. Gradually-typed languages (Python/Java) balance safety with ergonomics. Dynamically-typed languages (Ruby/PHP) focus on annotations and runtime validation. Mission-critical systems require ironclad type safety. Large teams and long timelines increase type safety value. Prototypes tolerate less coverage. Choose from 3 options."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Based on the library description, project context (ecosystem, project type, team size, timeline), choose the statement that best describes its contextualized development-time safety."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "Poor contextualized safety: Falls short of ecosystem norms and project requirements. Type/IDE investment mismatched to context."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Adequate contextualized safety: Meets baseline ecosystem expectations. Reasonably aligned to project context."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Excellent contextualized safety: Exceeds ecosystem norms and perfectly aligns to project context. Strong developer empathy and ecosystem citizenship."
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "output['scores'][0] * 0.0 + output['scores'][1] * 0.5 + output['scores'][2] * 1.0"
+        }
+      }
+    ],
+    "outputLength": null
+  },
+  {
+    "value": {
+      "library": "JavaScript partially TypeScript, 50% typed, separate .d.ts files",
+      "context": {
+        "team_experience": "intermediate",
+        "language_ecosystem": "typescript",
+        "project_type": "standard",
+        "timeline": "long_term",
+        "team_size": 20,
+        "quality_focus": "balanced"
+      }
+    },
+    "compiledTasks": [
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Assess this library's TYPE SYSTEM INTEGRATION AND COMPLETENESS. Evaluate: completeness of type coverage, accuracy matching runtime behavior, expressiveness using advanced features (discriminated unions, literal types, generics), generic type parameter flow, and minimization of escape hatches. For static languages (TypeScript/Rust/Haskell/Java), assess the type system. For dynamic languages (Ruby/Python/PHP), assess annotations, runtime validation, schema definitions, and IDE inference. Provide assessment from 5 options."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Based on the library provided, choose the statement that best describes its type system integration and completeness."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "No type coverage: Entirely untyped or pervasive escape hatches. Types contradict runtime behavior. No meaningful safety."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Minimal type coverage: <50% typed. Significant escape hatches. Trivial types only."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Moderate type coverage: ~75% typed. Gaps in complex areas. Some justified escape hatches."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Good type coverage: >90% typed. Accurate including edge cases. Advanced features used. Escape hatches minimized."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Exceptional: Complete coverage, faithful to all behavior, extensive advanced features, rare justified escape hatches."
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "output['scores'][0] * 0.0 + output['scores'][1] * 0.25 + output['scores'][2] * 0.5 + output['scores'][3] * 0.75 + output['scores'][4] * 1.0"
+        }
+      },
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Assess this library's IDE DEVELOPER EXPERIENCE AND TOOLING SUPPORT. Evaluate: autocompletion quality and helpfulness, inline documentation availability and quality, go-to-definition navigation support, compile-time error detection capabilities, refactoring safety with IDE tools. For dynamic languages, assess IDE inference and annotation quality. Choose from 4 options."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Based on the library provided, choose the statement that best describes its IDE developer experience and tooling support."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "No IDE integration: Absent autocompletion, no inline docs, failed navigation, runtime-only errors, unsafe refactoring."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Basic IDE support: Incomplete autocompletion, sparse docs, sometimes works, limited error detection, unreliable refactoring."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Strong IDE support: Comprehensive autocompletion with hints, good docs, reliable navigation, catches multiple error types, mostly safe refactoring."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Exceptional IDE experience: Perfect autocompletion with examples, rich docs, seamless navigation, catches most misuse patterns, mechanically safe refactoring."
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "output['scores'][0] * 0.0 + output['scores'][1] * 0.33 + output['scores'][2] * 0.66 + output['scores'][3] * 1.0"
+        }
+      },
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Provide a CONTEXT-WEIGHTED HOLISTIC SAFETY ASSESSMENT by synthesizing type system and IDE support, weighted by language ecosystem, project type, team size, and timeline. Strongly-typed languages (TypeScript/Rust/Haskell) prioritize type safety. Gradually-typed languages (Python/Java) balance safety with ergonomics. Dynamically-typed languages (Ruby/PHP) focus on annotations and runtime validation. Mission-critical systems require ironclad type safety. Large teams and long timelines increase type safety value. Prototypes tolerate less coverage. Choose from 3 options."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Based on the library description, project context (ecosystem, project type, team size, timeline), choose the statement that best describes its contextualized development-time safety."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "Poor contextualized safety: Falls short of ecosystem norms and project requirements. Type/IDE investment mismatched to context."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Adequate contextualized safety: Meets baseline ecosystem expectations. Reasonably aligned to project context."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Excellent contextualized safety: Exceeds ecosystem norms and perfectly aligns to project context. Strong developer empathy and ecosystem citizenship."
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "output['scores'][0] * 0.0 + output['scores'][1] * 0.5 + output['scores'][2] * 1.0"
+        }
+      }
+    ],
+    "outputLength": null
+  },
+  {
+    "value": {
+      "library": [
+        "Rust library with excellent type safety",
+        "Strong ownership system",
+        "All invalid states impossible to represent"
+      ],
+      "context": {
+        "team_experience": "senior",
+        "language_ecosystem": "rust",
+        "project_type": "large_codebase",
+        "timeline": "long_term",
+        "team_size": 15,
+        "quality_focus": "correctness"
+      }
+    },
+    "compiledTasks": [
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Assess this library's TYPE SYSTEM INTEGRATION AND COMPLETENESS. Evaluate: completeness of type coverage, accuracy matching runtime behavior, expressiveness using advanced features (discriminated unions, literal types, generics), generic type parameter flow, and minimization of escape hatches. For static languages (TypeScript/Rust/Haskell/Java), assess the type system. For dynamic languages (Ruby/Python/PHP), assess annotations, runtime validation, schema definitions, and IDE inference. Provide assessment from 5 options."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Based on the library provided, choose the statement that best describes its type system integration and completeness."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "No type coverage: Entirely untyped or pervasive escape hatches. Types contradict runtime behavior. No meaningful safety."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Minimal type coverage: <50% typed. Significant escape hatches. Trivial types only."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Moderate type coverage: ~75% typed. Gaps in complex areas. Some justified escape hatches."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Good type coverage: >90% typed. Accurate including edge cases. Advanced features used. Escape hatches minimized."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Exceptional: Complete coverage, faithful to all behavior, extensive advanced features, rare justified escape hatches."
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "output['scores'][0] * 0.0 + output['scores'][1] * 0.25 + output['scores'][2] * 0.5 + output['scores'][3] * 0.75 + output['scores'][4] * 1.0"
+        }
+      },
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Assess this library's IDE DEVELOPER EXPERIENCE AND TOOLING SUPPORT. Evaluate: autocompletion quality and helpfulness, inline documentation availability and quality, go-to-definition navigation support, compile-time error detection capabilities, refactoring safety with IDE tools. For dynamic languages, assess IDE inference and annotation quality. Choose from 4 options."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Based on the library provided, choose the statement that best describes its IDE developer experience and tooling support."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "No IDE integration: Absent autocompletion, no inline docs, failed navigation, runtime-only errors, unsafe refactoring."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Basic IDE support: Incomplete autocompletion, sparse docs, sometimes works, limited error detection, unreliable refactoring."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Strong IDE support: Comprehensive autocompletion with hints, good docs, reliable navigation, catches multiple error types, mostly safe refactoring."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Exceptional IDE experience: Perfect autocompletion with examples, rich docs, seamless navigation, catches most misuse patterns, mechanically safe refactoring."
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "output['scores'][0] * 0.0 + output['scores'][1] * 0.33 + output['scores'][2] * 0.66 + output['scores'][3] * 1.0"
+        }
+      },
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Provide a CONTEXT-WEIGHTED HOLISTIC SAFETY ASSESSMENT by synthesizing type system and IDE support, weighted by language ecosystem, project type, team size, and timeline. Strongly-typed languages (TypeScript/Rust/Haskell) prioritize type safety. Gradually-typed languages (Python/Java) balance safety with ergonomics. Dynamically-typed languages (Ruby/PHP) focus on annotations and runtime validation. Mission-critical systems require ironclad type safety. Large teams and long timelines increase type safety value. Prototypes tolerate less coverage. Choose from 3 options."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Based on the library description, project context (ecosystem, project type, team size, timeline), choose the statement that best describes its contextualized development-time safety."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "Poor contextualized safety: Falls short of ecosystem norms and project requirements. Type/IDE investment mismatched to context."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Adequate contextualized safety: Meets baseline ecosystem expectations. Reasonably aligned to project context."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Excellent contextualized safety: Exceeds ecosystem norms and perfectly aligns to project context. Strong developer empathy and ecosystem citizenship."
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "output['scores'][0] * 0.0 + output['scores'][1] * 0.5 + output['scores'][2] * 1.0"
+        }
+      }
+    ],
+    "outputLength": null
+  },
+  {
+    "value": {
+      "library": [
+        "Single item array describing a library"
+      ],
+      "context": {
+        "team_experience": "junior",
+        "language_ecosystem": "python",
+        "project_type": "prototype",
+        "timeline": "short_term",
+        "team_size": 2,
+        "quality_focus": "speed"
+      }
+    },
+    "compiledTasks": [
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Assess this library's TYPE SYSTEM INTEGRATION AND COMPLETENESS. Evaluate: completeness of type coverage, accuracy matching runtime behavior, expressiveness using advanced features (discriminated unions, literal types, generics), generic type parameter flow, and minimization of escape hatches. For static languages (TypeScript/Rust/Haskell/Java), assess the type system. For dynamic languages (Ruby/Python/PHP), assess annotations, runtime validation, schema definitions, and IDE inference. Provide assessment from 5 options."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Based on the library provided, choose the statement that best describes its type system integration and completeness."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "No type coverage: Entirely untyped or pervasive escape hatches. Types contradict runtime behavior. No meaningful safety."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Minimal type coverage: <50% typed. Significant escape hatches. Trivial types only."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Moderate type coverage: ~75% typed. Gaps in complex areas. Some justified escape hatches."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Good type coverage: >90% typed. Accurate including edge cases. Advanced features used. Escape hatches minimized."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Exceptional: Complete coverage, faithful to all behavior, extensive advanced features, rare justified escape hatches."
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "output['scores'][0] * 0.0 + output['scores'][1] * 0.25 + output['scores'][2] * 0.5 + output['scores'][3] * 0.75 + output['scores'][4] * 1.0"
+        }
+      },
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Assess this library's IDE DEVELOPER EXPERIENCE AND TOOLING SUPPORT. Evaluate: autocompletion quality and helpfulness, inline documentation availability and quality, go-to-definition navigation support, compile-time error detection capabilities, refactoring safety with IDE tools. For dynamic languages, assess IDE inference and annotation quality. Choose from 4 options."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Based on the library provided, choose the statement that best describes its IDE developer experience and tooling support."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "No IDE integration: Absent autocompletion, no inline docs, failed navigation, runtime-only errors, unsafe refactoring."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Basic IDE support: Incomplete autocompletion, sparse docs, sometimes works, limited error detection, unreliable refactoring."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Strong IDE support: Comprehensive autocompletion with hints, good docs, reliable navigation, catches multiple error types, mostly safe refactoring."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Exceptional IDE experience: Perfect autocompletion with examples, rich docs, seamless navigation, catches most misuse patterns, mechanically safe refactoring."
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "output['scores'][0] * 0.0 + output['scores'][1] * 0.33 + output['scores'][2] * 0.66 + output['scores'][3] * 1.0"
+        }
+      },
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Provide a CONTEXT-WEIGHTED HOLISTIC SAFETY ASSESSMENT by synthesizing type system and IDE support, weighted by language ecosystem, project type, team size, and timeline. Strongly-typed languages (TypeScript/Rust/Haskell) prioritize type safety. Gradually-typed languages (Python/Java) balance safety with ergonomics. Dynamically-typed languages (Ruby/PHP) focus on annotations and runtime validation. Mission-critical systems require ironclad type safety. Large teams and long timelines increase type safety value. Prototypes tolerate less coverage. Choose from 3 options."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Based on the library description, project context (ecosystem, project type, team size, timeline), choose the statement that best describes its contextualized development-time safety."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "Poor contextualized safety: Falls short of ecosystem norms and project requirements. Type/IDE investment mismatched to context."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Adequate contextualized safety: Meets baseline ecosystem expectations. Reasonably aligned to project context."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Excellent contextualized safety: Exceeds ecosystem norms and perfectly aligns to project context. Strong developer empathy and ecosystem citizenship."
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "output['scores'][0] * 0.0 + output['scores'][1] * 0.5 + output['scores'][2] * 1.0"
+        }
+      }
+    ],
+    "outputLength": null
+  },
+  {
+    "value": {
+      "library": [
+        "First aspect",
+        "Second aspect",
+        "Third aspect",
+        "Fourth aspect",
+        "Fifth aspect"
+      ],
+      "context": {
+        "team_experience": "senior",
+        "language_ecosystem": "typescript",
+        "project_type": "mission_critical",
+        "timeline": "long_term",
+        "team_size": 100,
+        "quality_focus": "correctness"
+      }
+    },
+    "compiledTasks": [
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Assess this library's TYPE SYSTEM INTEGRATION AND COMPLETENESS. Evaluate: completeness of type coverage, accuracy matching runtime behavior, expressiveness using advanced features (discriminated unions, literal types, generics), generic type parameter flow, and minimization of escape hatches. For static languages (TypeScript/Rust/Haskell/Java), assess the type system. For dynamic languages (Ruby/Python/PHP), assess annotations, runtime validation, schema definitions, and IDE inference. Provide assessment from 5 options."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Based on the library provided, choose the statement that best describes its type system integration and completeness."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "No type coverage: Entirely untyped or pervasive escape hatches. Types contradict runtime behavior. No meaningful safety."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Minimal type coverage: <50% typed. Significant escape hatches. Trivial types only."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Moderate type coverage: ~75% typed. Gaps in complex areas. Some justified escape hatches."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Good type coverage: >90% typed. Accurate including edge cases. Advanced features used. Escape hatches minimized."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Exceptional: Complete coverage, faithful to all behavior, extensive advanced features, rare justified escape hatches."
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "output['scores'][0] * 0.0 + output['scores'][1] * 0.25 + output['scores'][2] * 0.5 + output['scores'][3] * 0.75 + output['scores'][4] * 1.0"
+        }
+      },
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Assess this library's IDE DEVELOPER EXPERIENCE AND TOOLING SUPPORT. Evaluate: autocompletion quality and helpfulness, inline documentation availability and quality, go-to-definition navigation support, compile-time error detection capabilities, refactoring safety with IDE tools. For dynamic languages, assess IDE inference and annotation quality. Choose from 4 options."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Based on the library provided, choose the statement that best describes its IDE developer experience and tooling support."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "No IDE integration: Absent autocompletion, no inline docs, failed navigation, runtime-only errors, unsafe refactoring."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Basic IDE support: Incomplete autocompletion, sparse docs, sometimes works, limited error detection, unreliable refactoring."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Strong IDE support: Comprehensive autocompletion with hints, good docs, reliable navigation, catches multiple error types, mostly safe refactoring."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Exceptional IDE experience: Perfect autocompletion with examples, rich docs, seamless navigation, catches most misuse patterns, mechanically safe refactoring."
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "output['scores'][0] * 0.0 + output['scores'][1] * 0.33 + output['scores'][2] * 0.66 + output['scores'][3] * 1.0"
+        }
+      },
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Provide a CONTEXT-WEIGHTED HOLISTIC SAFETY ASSESSMENT by synthesizing type system and IDE support, weighted by language ecosystem, project type, team size, and timeline. Strongly-typed languages (TypeScript/Rust/Haskell) prioritize type safety. Gradually-typed languages (Python/Java) balance safety with ergonomics. Dynamically-typed languages (Ruby/PHP) focus on annotations and runtime validation. Mission-critical systems require ironclad type safety. Large teams and long timelines increase type safety value. Prototypes tolerate less coverage. Choose from 3 options."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Based on the library description, project context (ecosystem, project type, team size, timeline), choose the statement that best describes its contextualized development-time safety."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "Poor contextualized safety: Falls short of ecosystem norms and project requirements. Type/IDE investment mismatched to context."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Adequate contextualized safety: Meets baseline ecosystem expectations. Reasonably aligned to project context."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Excellent contextualized safety: Exceeds ecosystem norms and perfectly aligns to project context. Strong developer empathy and ecosystem citizenship."
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "output['scores'][0] * 0.0 + output['scores'][1] * 0.5 + output['scores'][2] * 1.0"
+        }
+      }
+    ],
+    "outputLength": null
+  }
+]
